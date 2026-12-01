@@ -86,7 +86,7 @@ jobs:
           node-version: 22
 
       - name: Достать собранный сайт
-        uses: actions/download-artifact@v5
+        uses: actions/download-artifact@v8
         with:
           name: github-pages
           path: artifact
