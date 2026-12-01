@@ -16,12 +16,12 @@
   },
   "license": "CC-BY-4.0",
   "dependencies": {
-    "@astrojs/markdown-remark": "^7.3.5",
-    "@astrojs/sitemap": "^3.7.4",
-    "@astrojs/starlight": "^0.42.4",
-    "astro": "^7.2.2",
+    "@astrojs/markdown-remark": "^7.3.10",
+    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/starlight": "^0.43.2",
+    "astro": "^7.4.13",
     "sharp": "^0.35.5",
-    "starlight-links-validator": "^0.26.0",
+    "starlight-links-validator": "^0.27.1",
     "unist-util-visit": "^5.1.0"
   },
   "devDependencies": {
